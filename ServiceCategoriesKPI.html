@@ -10,23 +10,23 @@ button{background:transparent}
 button:hover{background:#eaecee}
 button:focus-visible{outline:2px solid #0032a5;outline-offset:1px}
 .row{position:relative;flex:1;display:grid;grid-template-columns:124px 200px;column-gap:12px;align-items:center}
-.label{font-size:14px;line-height:1.2;color:#354a5f;text-align:left;white-space:nowrap}
+.label{font-size:15px;line-height:1.2;color:#354a5f;text-align:right;white-space:nowrap}
 .track{display:flex;align-items:center;gap:6px}
-.bar{flex:none;height:16px;transition:width .35s ease}
-.value{font-size:13px;line-height:1;color:#131e29}
-.tip{display:none;position:absolute;left:136px;bottom:calc(100% - 4px);z-index:10;padding:6px 10px;border-radius:8px;background:#131e29;color:#fff;font-size:13px;font-weight:700;line-height:1.3;white-space:nowrap;pointer-events:none}
+.bar{flex:none;height:30px;transition:width .35s ease}
+.value{font-size:15px;line-height:1;color:#131e29}
+.tip{display:none;position:absolute;left:136px;bottom:calc(100% - 7px);z-index:10;padding:6px 10px;border-radius:8px;background:#131e29;color:#fff;font-size:13px;font-weight:700;line-height:1.3;white-space:nowrap;pointer-events:none}
 .row:hover .tip{display:block}
 @media (prefers-reduced-motion:reduce){.bar{transition:none}}
 </style>
 </head>
 <body>
-<div dir="rtl" style="width:540px;height:190px;box-sizing:border-box;background:#fff;border-radius:12px;box-shadow:0 0 .125rem 0 rgba(34,53,72,.2), 0 .125rem .25rem 0 rgba(34,53,72,.2);display:flex;justify-content:space-between;padding:14px 20px;color:#131e29">
+<div dir="rtl" style="width:527px;height:346px;box-sizing:border-box;background:#fff;border-radius:12px;box-shadow:0 0 .125rem 0 rgba(34,53,72,.2), 0 .125rem .25rem 0 rgba(34,53,72,.2);display:flex;justify-content:space-between;padding:20px;color:#131e29">
   <div style="display:flex;flex-direction:column;justify-content:space-between;flex:none">
     <div style="display:flex;flex-direction:column;gap:2px">
-      <div style="font-size:16px;font-weight:700;line-height:1.3;color:#4e647a">קטגוריות</div>
+      <div style="font-size:18px;font-weight:700;line-height:1.3;color:#4e647a">קטגוריות</div>
     </div>
     <div style="display:flex;flex-direction:column;gap:4px">
-      <div style="font-size:26px;font-weight:400;line-height:1.1;color:#4e647a"><span id="total"></span></div>
+      <div style="font-size:32px;font-weight:400;line-height:1.1;color:#4e647a"><span id="total"></span></div>
       <div style="font-size:14px;line-height:1.3;color:#556b82">Total</div>
     </div>
   </div>
@@ -39,7 +39,7 @@ button:focus-visible{outline:2px solid #0032a5;outline-offset:1px}
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v5h5"></path><path d="M3.500 9a9 9 0 1 1-.500 4"></path></svg>
       </button>
     </div>
-    <div style="position:relative;height:126px">
+    <div style="position:relative;height:262px">
       <div aria-hidden="true" style="position:absolute;top:0;bottom:0;left:136px;width:1px;background:#d9d9d9"></div>
       <div aria-hidden="true" style="position:absolute;top:0;bottom:0;left:236px;width:1px;background:#e5e5e5"></div>
       <div aria-hidden="true" style="position:absolute;top:0;bottom:0;left:336px;width:1px;background:#e5e5e5"></div>
